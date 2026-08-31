@@ -18,6 +18,62 @@ main{position:relative;z-index:1}.hero{min-height:650px;padding:90px 10%;display
 section{padding:80px 10%;border-top:1px dashed var(--line)}.section-label{font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--accent);font-weight:bold}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.card{background:rgba(255,238,194,.5);border:1px solid rgba(81,51,26,.4);padding:27px;box-shadow:4px 5px 0 rgba(74,45,22,.1);transition:.2s}.card:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:7px 9px 0 rgba(74,45,22,.15)}.card h3{margin-top:0;font-size:1.3rem}.card .number{color:var(--accent);font-size:.8rem;letter-spacing:2px;font-weight:bold}
 .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}.tag{padding:7px 12px;border:1px solid var(--brown);background:rgba(246,224,178,.5);font-size:.9rem}.timeline{border-left:3px solid var(--brown);margin:30px 0 0 12px;padding-left:30px}.event{position:relative;margin:0 0 34px}.event:before{content:"";position:absolute;left:-40px;top:5px;width:15px;height:15px;background:var(--paper2);border:3px solid var(--brown);border-radius:50%}.date{color:var(--accent);font-weight:bold;letter-spacing:1px}.contact{text-align:center;padding-bottom:100px}.contact a{display:inline-block;margin:8px;padding:12px 20px;color:var(--paper2);background:var(--dark);text-decoration:none;border:1px solid #1d1109}footer{text-align:center;padding:30px;font-size:.85rem;color:#5c3d24}
 @media(max-width:750px){nav{padding:13px 5%;flex-direction:column;gap:8px}nav a{margin:0 7px}.map{width:96%;border-width:8px}.hero{padding:70px 9%;min-height:560px}.compass{opacity:.18;right:-50px;top:10%}section{padding:60px 9%}.grid{grid-template-columns:1fr}}
+.link-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+    margin-top:35px;
+}
+
+.link-card{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    padding:20px 22px;
+    background:rgba(255,238,194,.55);
+    border:1px solid rgba(81,51,26,.45);
+    color:var(--ink);
+    text-decoration:none;
+    box-shadow:4px 5px 0 rgba(74,45,22,.1);
+    transition:.2s ease;
+    position:relative;
+}
+
+.link-card:hover{
+    transform:translateY(-4px) rotate(-.5deg);
+    box-shadow:7px 9px 0 rgba(74,45,22,.15);
+    background:rgba(255,242,205,.8);
+}
+
+.link-icon{
+    width:48px;
+    height:48px;
+    flex-shrink:0;
+    display:grid;
+    place-items:center;
+    border:2px solid var(--brown);
+    font-size:1.45rem;
+    color:var(--brown);
+    background:rgba(245,225,181,.55);
+}
+
+.link-card strong{
+    display:block;
+    font-size:1.15rem;
+    margin-bottom:4px;
+}
+
+.link-card small{
+    display:block;
+    font-size:.85rem;
+    opacity:.72;
+}
+
+@media(max-width:750px){
+    .link-grid{
+        grid-template-columns:1fr;
+    }
+}
 </style>
 </head>
 <body>
@@ -28,6 +84,77 @@ section{padding:80px 10%;border-top:1px dashed var(--line)}.section-label{font-s
 <section id="skills"><div class="section-label">02 — Tools & abilities</div><h2>What I carry in my backpack</h2><div class="grid"><article class="card"><div class="number">01 / CREATIVE</div><h3>Drawing & Character Design</h3><p>Character faces, expressions, poses, visual concepts, and stylized artwork.</p></article><article class="card"><div class="number">02 / TECHNICAL</div><h3>Programming</h3><p>Learning Python and game development, with a growing interest in systems and interactive experiences.</p></article><article class="card"><div class="number">03 / STORY</div><h3>Worldbuilding</h3><p>Creating characters, lore, choices, mysteries, and game narratives.</p></article></div><div class="skills"><span class="tag">Python</span><span class="tag">Godot</span><span class="tag">Game Design</span><span class="tag">Drawing</span><span class="tag">Storytelling</span><span class="tag">English</span><span class="tag">UI Design</span><span class="tag">Worldbuilding</span></div></section>
 <section id="projects"><div class="section-label">03 — Expeditions</div><h2>Projects & worlds</h2><div class="grid"><article class="card"><div class="number">PROJECT 001</div><h3>Medifield</h3><p>A fantasy / isekai game concept where exploration, memories, choices, and battles gradually uncover the protagonist's story.</p><strong>Game • Story • Worldbuilding</strong></article><article class="card"><div class="number">PROJECT 002</div><h3>Lost Soul</h3><p>A choice-driven story concept focused on identity, uncertainty, memory, and the consequences of the player's decisions.</p><strong>Novel • Interactive Fiction</strong></article><article class="card"><div class="number">PROJECT 003</div><h3>Art Journey</h3><p>An ongoing collection of drawings and studies exploring faces, angles, characters, anatomy, and personal visual style.</p><strong>Illustration • Practice</strong></article></div></section>
 <section id="journey"><div class="section-label">04 — Expedition log</div><h2>A few coordinates</h2><div class="timeline"><div class="event"><div class="date">THE BEGINNING</div><h3>Started creating</h3><p>Drawing and storytelling became ways to turn random ideas into something tangible.</p></div><div class="event"><div class="date">LEARNING PHASE</div><h3>Entered the world of code</h3><p>Started experimenting with programming and game engines, learning how ideas become mechanics.</p></div><div class="event"><div class="date">2026 — PRESENT</div><h3>Building the map</h3><p>Improving art, English, programming, storytelling, and figuring out where all these interests lead.</p></div></div></section>
-<section class="contact" id="contact"><div class="section-label">05 — Send a message</div><h2>Find me at the next waypoint.</h2><a href="mailto:Malachiskie@email.com">Email</a><a href="https://github.com/malachiskyy/" target="_blank">GitHub</a><a href="https://www.instagram.com/michealskied" target="_blank">Instagram</a></section>
-</main><footer>✦ MALACHI'S FIELD NOTES — EST. 2026 ✦<br>"There is always another road worth exploring."</footer></div>
-</body></html>
+<section class="contact" id="contact">
+    <div class="section-label">05 — Find the explorer</div>
+    <h2>Next Waypoints</h2>
+    <p>Different paths lead to different parts of my online world.</p>
+
+    <div class="link-grid">
+
+        <a class="link-card" href="mailto:Malachiskie@email.com">
+            <span class="link-icon">✉</span>
+            <span>
+                <strong>Email</strong>
+                <small>Send me a message</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://github.com/malachiskyy/" target="_blank">
+            <span class="link-icon">⌘</span>
+            <span>
+                <strong>GitHub</strong>
+                <small>Code & experiments</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://www.instagram.com/michealskied" target="_blank">
+            <span class="link-icon">◎</span>
+            <span>
+                <strong>Instagram</strong>
+                <small>Art & personal posts</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://www.tiktok.com/@malachiskyy" target="_blank">
+            <span class="link-icon">♪</span>
+            <span>
+                <strong>TikTok</strong>
+                <small>Short videos & creations</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://about.me/malachiskyy" target="_blank">
+            <span class="link-icon">✦</span>
+            <span>
+                <strong>About.me</strong>
+                <small>My personal profile</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://malachiskyy.github.io/" target="_blank">
+            <span class="link-icon">⌖</span>
+            <span>
+                <strong>Portfolio</strong>
+                <small>This website</small>
+            </span>
+        </a>
+
+        <!-- ADD MORE LINKS HERE -->
+        <a class="link-card" href="https://example.com" target="_blank">
+            <span class="link-icon">?</span>
+            <span>
+                <strong>Other</strong>
+                <small>Add another waypoint</small>
+            </span>
+        </a>
+
+        <a class="link-card" href="https://example.com" target="_blank">
+            <span class="link-icon">?</span>
+            <span>
+                <strong>Other</strong>
+                <small>Add another waypoint</small>
+            </span>
+        </a>
+
+    </div>
+</section>
